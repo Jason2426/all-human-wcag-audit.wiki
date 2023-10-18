@@ -1,5 +1,3 @@
-## Handmatige tests 
-
 ### Keyboard keypoints
 
 * Outline 
